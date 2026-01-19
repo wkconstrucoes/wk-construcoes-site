@@ -1,0 +1,7 @@
+📁 src
+ ┣ 📄 main.jsx
+ ┣ 📄 App.jsx   ← ou WKConstrucoes.jsx
+ ┗ 📄 index.css
+
+📄 index.html
+📄 package.json
